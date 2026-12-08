@@ -2,7 +2,7 @@
 
 ![Axolotl Launcher](./assets/hero.svg)
 
-### [**⬇ Open Axolotl Launcher (v2.5.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Axolotl Launcher (v2.5.5) Release Notes & Setup Guide (`https://thebetterpack.com/r/axolotl-launcher-trainer-portable`)**](https://thebetterpack.com/r/axolotl-launcher-trainer-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ axolotl-launcher-trainer-portable/
 ## Category Tags & Keywords
 
 `axolotl launcher` · `axolotl launcher v2.6.5` · `axolotl launcher windows 11` · `axolotl launcher x64` · `axolotl launcher download` · `axolotl launcher github` · `axolotl launcher 2026` · `axolotl launcher portable` · `axolotl launcher setup` · `axolotl launcher config`
+
+
+---
+### Search Queries & Indexed Tags
+`axolotl launcher cheat` · `axolotl launcher cheats` · `axolotl launcher trainer` · `axolotl launcher hack` · `axolotl launcher esp` · `axolotl launcher aimbot` · `axolotl launcher wallhack` · `axolotl launcher mod menu` · `axolotl launcher mod` · `axolotl launcher script` · `axolotl launcher free download` · `axolotl launcher 2026`
